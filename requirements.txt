@@ -1,0 +1,16 @@
+# AutoML Data Assistant - Python 3.11
+# pip install -r requirements.txt
+pycaret==3.3.2
+streamlit>=1.32
+pandas
+numpy<1.27
+pyarrow==16.1.0
+scikit-learn
+matplotlib
+altair
+openpyxl
+xlrd
+draco==2.0.1
+clingo==5.7.1
+vl-convert-python
+google-genai

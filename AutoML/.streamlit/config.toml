@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#F97316"              # Màu cam chủ đạo (nút bấm, slider, viền active, radio)
+backgroundColor = "#FFFFFF"           # Nền chính màu trắng
+secondaryBackgroundColor = "#eeebdc"  # Nền thanh bên trái (sidebar) và các ô thẻ: cam kem rất nhạt
+textColor = "#1F2937"                 # Màu chữ xám đậm dễ đọc
+font = "sans serif"
