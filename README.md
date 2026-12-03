@@ -1,6 +1,6 @@
 # AutoML Data Assistant
 
-Ứng dụng web (Streamlit) hỗ trợ **tiền xử lý và trực quan hóa dữ liệu dạng bảng**. Ứng dụng nhận diện vai trò của từng cột (id, numeric, categorical, datetime, text, drop), từ đó quyết định cách làm sạch dữ liệu và gợi ý biểu đồ phù hợp. Đồ án môn Machine Learning, <ghi rõ: đồ án cá nhân hay nhóm, và phần việc của bạn>.
+Ứng dụng web (Streamlit) hỗ trợ **tiền xử lý và trực quan hóa dữ liệu dạng bảng**. Ứng dụng nhận diện vai trò của từng cột (id, numeric, categorical, datetime, text, drop), từ đó quyết định cách làm sạch dữ liệu và gợi ý biểu đồ phù hợp. Đồ án môn Machine Learning, đồ án cá nhân, do tôi thực hiện.
 
 ## Ảnh chụp màn hình
 
@@ -15,7 +15,7 @@
 ## Tính năng
 
 - Đọc dữ liệu từ file CSV và Excel (`.xls`, `.xlsx`)
-- Nhận diện vai trò từng cột: id, numeric, categorical, datetime, text, drop. <ghi rõ: ứng dụng mặc định dùng bộ luật hay model, và có cho đổi không>
+- Nhận diện vai trò từng cột: id, numeric, categorical, datetime, text, drop. 
 - Phát hiện và xử lý giá trị thiếu, kể cả các mã thiếu viết bằng ký hiệu như `-1`, `?`, `N/A`
 - Gợi ý và vẽ biểu đồ dựa trên Draco (Altair)
 - AI Insights (tùy chọn): nhận xét tự động cho biểu đồ bằng Gemini API
